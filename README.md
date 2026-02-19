@@ -25,7 +25,7 @@ The agent utilizes a state-of-the-art data flow:
 ### Steps
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/glaubinhofranca-dotcom/25_Autonomous_Agent_Exe.git](https://github.com/glaubinhofranca-dotcom/25_Autonomous_Agent_Exe.git)
+   git clone https://github.com/glaubinhofranca-dotcom/25_Autonomous_Agent_Exe.git
    ```
 2. Install dependencies:
    ```bash
